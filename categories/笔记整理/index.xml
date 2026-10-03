@@ -7,7 +7,7 @@
         <generator>Hugo -- gohugo.io</generator>
         <language>en-us</language>
         <copyright>龙林</copyright>
-        <lastBuildDate>Wed, 08 Jul 2026 11:41:47 +0800</lastBuildDate><atom:link href="https://hanbing116.github.io/categories/%E7%AC%94%E8%AE%B0%E6%95%B4%E7%90%86/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Sat, 03 Oct 2026 12:57:01 +0800</lastBuildDate><atom:link href="https://hanbing116.github.io/categories/%E7%AC%94%E8%AE%B0%E6%95%B4%E7%90%86/index.xml" rel="self" type="application/rss+xml" /><item>
         <title>动物学及实验（甲）</title>
         <link>https://hanbing116.github.io/p/%E5%8A%A8%E7%89%A9%E5%AD%A6%E5%8F%8A%E5%AE%9E%E9%AA%8C%E7%94%B2/</link>
         <pubDate>Tue, 30 Jun 2026 15:47:33 +0800</pubDate>
@@ -31,16 +31,22 @@
   &lt;p style=&#34;font-weight: 600; margin-bottom: 10px; margin-top: 0;&#34;&gt;PDF预览：&lt;/p&gt;
   &lt;!-- 外层容器：彻底清除所有可能产生边框/阴影的样式 --&gt;
   &lt;div id=&#34;pdf-container&#34; style=&#34;width: 100%; margin: 0 auto; overflow: hidden; box-sizing: border-box; border: none; box-shadow: none; background: transparent;&#34;&gt;
-    &lt;object
-      data=&#34;/pdfs/人工智能与机器学习.pdf#view=FitH&amp;zoom=100&#34;
-      type=&#34;application/pdf&#34;
-      style=&#34;width: 100%; height: 1000px; border: none !important; display: block; box-sizing: border-box; overflow: hidden; box-shadow: none !important; outline: none !important;&#34;
-      scrolling=&#34;no&#34;
-    &gt;
-      &lt;div style=&#34;width: 100%; height: 1000px; display: flex; align-items: center; justify-content: center; border: none; box-sizing: border-box; box-shadow: none; outline: none;&#34;&gt;
-        无法预览，请&lt;a href=&#34;https://hanbing116.github.io/pdfs/人工智能与机器学习.pdf&#34; target=&#34;_blank&#34; style=&#34;color: #0078d4; text-decoration: underline;&#34;&gt;点击查看/下载&lt;/a&gt;
-      &lt;/div&gt;
-    &lt;/object&gt;
+    &lt;div class=&#34;pdf-embed&#34; style=&#34;--pdf-embed-height: 1000px;&#34;&gt;
+      &lt;iframe
+        class=&#34;pdf-embed__frame&#34;
+        src=&#34;https://hanbing116.github.io/pdfjs/web/viewer.html?file=%2Fpdfs%2F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0.pdf&#34;
+        title=&#34;PDF 预览&#34;
+        loading=&#34;lazy&#34;
+        allowfullscreen&gt;
+      &lt;/iframe&gt;
+      &lt;noscript&gt;
+        &lt;p class=&#34;pdf-embed__fallback&#34;&gt;这个 PDF 需要浏览器启用 JavaScript 才能显示。&lt;/p&gt;
+      &lt;/noscript&gt;
+      &lt;p class=&#34;pdf-embed__fallback&#34;&gt;
+        如果上方空白（手机上较常见），&lt;a href=&#34;https://hanbing116.github.io/pdfs/%e4%ba%ba%e5%b7%a5%e6%99%ba%e8%83%bd%e4%b8%8e%e6%9c%ba%e5%99%a8%e5%ad%a6%e4%b9%a0.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;点此在新标签页打开 / 下载 PDF&lt;/a&gt;。
+      &lt;/p&gt;
+    &lt;/div&gt;
+
   &lt;/div&gt;
   &lt;div style=&#34;margin-top: 15px; text-align: center; box-sizing: border-box;&#34;&gt;
     &lt;a 
@@ -53,19 +59,6 @@
     &lt;/a&gt;
   &lt;/div&gt;
 &lt;/div&gt;
-&lt;!-- 强制覆盖浏览器给object标签的默认样式 --&gt;
-&lt;style&gt;
-  #pdf-container object {
-    border: none !important;
-    box-shadow: none !important;
-    outline: none !important;
-    background: transparent !important;
-  }
-  /* 针对部分浏览器的内嵌PDF viewer样式重置 */
-  #pdf-container object::-webkit-scrollbar {
-    display: none;
-  }
-&lt;/style&gt;
 &lt;h1 id=&#34;作业&#34;&gt;作业
 &lt;/h1&gt;&lt;div style=&#34;margin: 1rem 0;&#34;&gt;     &lt;a href=&#34;https://github.com/hanbing116/hanbing116.github.io/releases/download/zip/homework.zip&#34;         download=&#34;homework.zip&#34;        style=&#34;display: inline-block; padding: 10px 20px; background-color: #0969da; color: white; border-radius: 6px; text-decoration: none; margin: 6px 0;&#34;&gt;         📦 下载zip     &lt;/a&gt;     &lt;/div&gt;
 &lt;h1 id=&#34;实践课作业&#34;&gt;实践课作业
@@ -91,16 +84,22 @@
   &lt;p style=&#34;font-weight: 600; margin-bottom: 10px; margin-top: 0;&#34;&gt;PDF预览：&lt;/p&gt;
   &lt;!-- 外层容器：彻底清除所有可能产生边框/阴影的样式 --&gt;
   &lt;div id=&#34;pdf-container&#34; style=&#34;width: 100%; margin: 0 auto; overflow: hidden; box-sizing: border-box; border: none; box-shadow: none; background: transparent;&#34;&gt;
-    &lt;object
-      data=&#34;/pdfs/mindmap.pdf#view=FitH&amp;zoom=100&#34;
-      type=&#34;application/pdf&#34;
-      style=&#34;width: 100%; height: 1000px; border: none !important; display: block; box-sizing: border-box; overflow: hidden; box-shadow: none !important; outline: none !important;&#34;
-      scrolling=&#34;no&#34;
-    &gt;
-      &lt;div style=&#34;width: 100%; height: 1000px; display: flex; align-items: center; justify-content: center; border: none; box-sizing: border-box; box-shadow: none; outline: none;&#34;&gt;
-        无法预览，请&lt;a href=&#34;https://hanbing116.github.io/pdfs/mindmap.pdf&#34; target=&#34;_blank&#34; style=&#34;color: #0078d4; text-decoration: underline;&#34;&gt;点击查看/下载&lt;/a&gt;
-      &lt;/div&gt;
-    &lt;/object&gt;
+    &lt;div class=&#34;pdf-embed&#34; style=&#34;--pdf-embed-height: 1000px;&#34;&gt;
+      &lt;iframe
+        class=&#34;pdf-embed__frame&#34;
+        src=&#34;https://hanbing116.github.io/pdfjs/web/viewer.html?file=%2Fpdfs%2Fmindmap.pdf&#34;
+        title=&#34;PDF 预览&#34;
+        loading=&#34;lazy&#34;
+        allowfullscreen&gt;
+      &lt;/iframe&gt;
+      &lt;noscript&gt;
+        &lt;p class=&#34;pdf-embed__fallback&#34;&gt;这个 PDF 需要浏览器启用 JavaScript 才能显示。&lt;/p&gt;
+      &lt;/noscript&gt;
+      &lt;p class=&#34;pdf-embed__fallback&#34;&gt;
+        如果上方空白（手机上较常见），&lt;a href=&#34;https://hanbing116.github.io/pdfs/mindmap.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;点此在新标签页打开 / 下载 PDF&lt;/a&gt;。
+      &lt;/p&gt;
+    &lt;/div&gt;
+
   &lt;/div&gt;
   &lt;div style=&#34;margin-top: 15px; text-align: center; box-sizing: border-box;&#34;&gt;
     &lt;a 
@@ -113,34 +112,27 @@
     &lt;/a&gt;
   &lt;/div&gt;
 &lt;/div&gt;
-&lt;!-- 强制覆盖浏览器给object标签的默认样式 --&gt;
-&lt;style&gt;
-  #pdf-container object {
-    border: none !important;
-    box-shadow: none !important;
-    outline: none !important;
-    background: transparent !important;
-  }
-  /* 针对部分浏览器的内嵌PDF viewer样式重置 */
-  #pdf-container object::-webkit-scrollbar {
-    display: none;
-  }
-&lt;/style&gt;
 &lt;h1 id=&#34;实验报告&#34;&gt;实验报告
 &lt;/h1&gt;&lt;div style=&#34;margin: 20px 0; padding: 10px; border: 1px solid #eee; border-radius: 8px; box-sizing: border-box;&#34;&gt;
   &lt;p style=&#34;font-weight: 600; margin-bottom: 10px; margin-top: 0;&#34;&gt;PDF预览：&lt;/p&gt;
   &lt;!-- 外层容器：彻底清除所有可能产生边框/阴影的样式 --&gt;
   &lt;div id=&#34;pdf-container&#34; style=&#34;width: 100%; margin: 0 auto; overflow: hidden; box-sizing: border-box; border: none; box-shadow: none; background: transparent;&#34;&gt;
-    &lt;object
-      data=&#34;/pdfs/水稻磷调控SPX1与PHR2蛋白互作与分子生物学实验探究.pdf#view=FitH&amp;zoom=100&#34;
-      type=&#34;application/pdf&#34;
-      style=&#34;width: 100%; height: 1000px; border: none !important; display: block; box-sizing: border-box; overflow: hidden; box-shadow: none !important; outline: none !important;&#34;
-      scrolling=&#34;no&#34;
-    &gt;
-      &lt;div style=&#34;width: 100%; height: 1000px; display: flex; align-items: center; justify-content: center; border: none; box-sizing: border-box; box-shadow: none; outline: none;&#34;&gt;
-        无法预览，请&lt;a href=&#34;https://hanbing116.github.io/pdfs/水稻磷调控SPX1与PHR2蛋白互作与分子生物学实验探究.pdf&#34; target=&#34;_blank&#34; style=&#34;color: #0078d4; text-decoration: underline;&#34;&gt;点击查看/下载&lt;/a&gt;
-      &lt;/div&gt;
-    &lt;/object&gt;
+    &lt;div class=&#34;pdf-embed&#34; style=&#34;--pdf-embed-height: 1000px;&#34;&gt;
+      &lt;iframe
+        class=&#34;pdf-embed__frame&#34;
+        src=&#34;https://hanbing116.github.io/pdfjs/web/viewer.html?file=%2Fpdfs%2F%E6%B0%B4%E7%A8%BB%E7%A3%B7%E8%B0%83%E6%8E%A7SPX1%E4%B8%8EPHR2%E8%9B%8B%E7%99%BD%E4%BA%92%E4%BD%9C%E4%B8%8E%E5%88%86%E5%AD%90%E7%94%9F%E7%89%A9%E5%AD%A6%E5%AE%9E%E9%AA%8C%E6%8E%A2%E7%A9%B6.pdf&#34;
+        title=&#34;PDF 预览&#34;
+        loading=&#34;lazy&#34;
+        allowfullscreen&gt;
+      &lt;/iframe&gt;
+      &lt;noscript&gt;
+        &lt;p class=&#34;pdf-embed__fallback&#34;&gt;这个 PDF 需要浏览器启用 JavaScript 才能显示。&lt;/p&gt;
+      &lt;/noscript&gt;
+      &lt;p class=&#34;pdf-embed__fallback&#34;&gt;
+        如果上方空白（手机上较常见），&lt;a href=&#34;https://hanbing116.github.io/pdfs/%e6%b0%b4%e7%a8%bb%e7%a3%b7%e8%b0%83%e6%8e%a7SPX1%e4%b8%8ePHR2%e8%9b%8b%e7%99%bd%e4%ba%92%e4%bd%9c%e4%b8%8e%e5%88%86%e5%ad%90%e7%94%9f%e7%89%a9%e5%ad%a6%e5%ae%9e%e9%aa%8c%e6%8e%a2%e7%a9%b6.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;点此在新标签页打开 / 下载 PDF&lt;/a&gt;。
+      &lt;/p&gt;
+    &lt;/div&gt;
+
   &lt;/div&gt;
   &lt;div style=&#34;margin-top: 15px; text-align: center; box-sizing: border-box;&#34;&gt;
     &lt;a 
@@ -153,19 +145,6 @@
     &lt;/a&gt;
   &lt;/div&gt;
 &lt;/div&gt;
-&lt;!-- 强制覆盖浏览器给object标签的默认样式 --&gt;
-&lt;style&gt;
-  #pdf-container object {
-    border: none !important;
-    box-shadow: none !important;
-    outline: none !important;
-    background: transparent !important;
-  }
-  /* 针对部分浏览器的内嵌PDF viewer样式重置 */
-  #pdf-container object::-webkit-scrollbar {
-    display: none;
-  }
-&lt;/style&gt;
 </description>
         </item>
         <item>
@@ -181,16 +160,22 @@
   &lt;p style=&#34;font-weight: 600; margin-bottom: 10px; margin-top: 0;&#34;&gt;PDF预览：&lt;/p&gt;
   &lt;!-- 外层容器：彻底清除所有可能产生边框/阴影的样式 --&gt;
   &lt;div id=&#34;pdf-container&#34; style=&#34;width: 100%; margin: 0 auto; overflow: hidden; box-sizing: border-box; border: none; box-shadow: none; background: transparent;&#34;&gt;
-    &lt;object
-      data=&#34;/pdfs/普物2课堂笔记.pdf#view=FitH&amp;zoom=100&#34;
-      type=&#34;application/pdf&#34;
-      style=&#34;width: 100%; height: 1000px; border: none !important; display: block; box-sizing: border-box; overflow: hidden; box-shadow: none !important; outline: none !important;&#34;
-      scrolling=&#34;no&#34;
-    &gt;
-      &lt;div style=&#34;width: 100%; height: 1000px; display: flex; align-items: center; justify-content: center; border: none; box-sizing: border-box; box-shadow: none; outline: none;&#34;&gt;
-        无法预览，请&lt;a href=&#34;https://hanbing116.github.io/pdfs/普物2课堂笔记.pdf&#34; target=&#34;_blank&#34; style=&#34;color: #0078d4; text-decoration: underline;&#34;&gt;点击查看/下载&lt;/a&gt;
-      &lt;/div&gt;
-    &lt;/object&gt;
+    &lt;div class=&#34;pdf-embed&#34; style=&#34;--pdf-embed-height: 1000px;&#34;&gt;
+      &lt;iframe
+        class=&#34;pdf-embed__frame&#34;
+        src=&#34;https://hanbing116.github.io/pdfjs/web/viewer.html?file=%2Fpdfs%2F%E6%99%AE%E7%89%A92%E8%AF%BE%E5%A0%82%E7%AC%94%E8%AE%B0.pdf&#34;
+        title=&#34;PDF 预览&#34;
+        loading=&#34;lazy&#34;
+        allowfullscreen&gt;
+      &lt;/iframe&gt;
+      &lt;noscript&gt;
+        &lt;p class=&#34;pdf-embed__fallback&#34;&gt;这个 PDF 需要浏览器启用 JavaScript 才能显示。&lt;/p&gt;
+      &lt;/noscript&gt;
+      &lt;p class=&#34;pdf-embed__fallback&#34;&gt;
+        如果上方空白（手机上较常见），&lt;a href=&#34;https://hanbing116.github.io/pdfs/%e6%99%ae%e7%89%a92%e8%af%be%e5%a0%82%e7%ac%94%e8%ae%b0.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;点此在新标签页打开 / 下载 PDF&lt;/a&gt;。
+      &lt;/p&gt;
+    &lt;/div&gt;
+
   &lt;/div&gt;
   &lt;div style=&#34;margin-top: 15px; text-align: center; box-sizing: border-box;&#34;&gt;
     &lt;a 
@@ -203,35 +188,28 @@
     &lt;/a&gt;
   &lt;/div&gt;
 &lt;/div&gt;
-&lt;!-- 强制覆盖浏览器给object标签的默认样式 --&gt;
-&lt;style&gt;
-  #pdf-container object {
-    border: none !important;
-    box-shadow: none !important;
-    outline: none !important;
-    background: transparent !important;
-  }
-  /* 针对部分浏览器的内嵌PDF viewer样式重置 */
-  #pdf-container object::-webkit-scrollbar {
-    display: none;
-  }
-&lt;/style&gt;
 &lt;h1 id=&#34;期末补天笔记&#34;&gt;期末补天笔记
 &lt;/h1&gt;&lt;p&gt;这一部分主要是期末复习写的笔记，从电磁学开始到氢原子结构（前面几张手写的比较潦草，见谅😣）再也不想学普物了……&lt;/p&gt;
 &lt;div style=&#34;margin: 20px 0; padding: 10px; border: 1px solid #eee; border-radius: 8px; box-sizing: border-box;&#34;&gt;
   &lt;p style=&#34;font-weight: 600; margin-bottom: 10px; margin-top: 0;&#34;&gt;PDF预览：&lt;/p&gt;
   &lt;!-- 外层容器：彻底清除所有可能产生边框/阴影的样式 --&gt;
   &lt;div id=&#34;pdf-container&#34; style=&#34;width: 100%; margin: 0 auto; overflow: hidden; box-sizing: border-box; border: none; box-shadow: none; background: transparent;&#34;&gt;
-    &lt;object
-      data=&#34;/pdfs/普物2期末补天.pdf#view=FitH&amp;zoom=100&#34;
-      type=&#34;application/pdf&#34;
-      style=&#34;width: 100%; height: 1000px; border: none !important; display: block; box-sizing: border-box; overflow: hidden; box-shadow: none !important; outline: none !important;&#34;
-      scrolling=&#34;no&#34;
-    &gt;
-      &lt;div style=&#34;width: 100%; height: 1000px; display: flex; align-items: center; justify-content: center; border: none; box-sizing: border-box; box-shadow: none; outline: none;&#34;&gt;
-        无法预览，请&lt;a href=&#34;https://hanbing116.github.io/pdfs/普物2期末补天.pdf&#34; target=&#34;_blank&#34; style=&#34;color: #0078d4; text-decoration: underline;&#34;&gt;点击查看/下载&lt;/a&gt;
-      &lt;/div&gt;
-    &lt;/object&gt;
+    &lt;div class=&#34;pdf-embed&#34; style=&#34;--pdf-embed-height: 1000px;&#34;&gt;
+      &lt;iframe
+        class=&#34;pdf-embed__frame&#34;
+        src=&#34;https://hanbing116.github.io/pdfjs/web/viewer.html?file=%2Fpdfs%2F%E6%99%AE%E7%89%A92%E6%9C%9F%E6%9C%AB%E8%A1%A5%E5%A4%A9.pdf&#34;
+        title=&#34;PDF 预览&#34;
+        loading=&#34;lazy&#34;
+        allowfullscreen&gt;
+      &lt;/iframe&gt;
+      &lt;noscript&gt;
+        &lt;p class=&#34;pdf-embed__fallback&#34;&gt;这个 PDF 需要浏览器启用 JavaScript 才能显示。&lt;/p&gt;
+      &lt;/noscript&gt;
+      &lt;p class=&#34;pdf-embed__fallback&#34;&gt;
+        如果上方空白（手机上较常见），&lt;a href=&#34;https://hanbing116.github.io/pdfs/%e6%99%ae%e7%89%a92%e6%9c%9f%e6%9c%ab%e8%a1%a5%e5%a4%a9.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;点此在新标签页打开 / 下载 PDF&lt;/a&gt;。
+      &lt;/p&gt;
+    &lt;/div&gt;
+
   &lt;/div&gt;
   &lt;div style=&#34;margin-top: 15px; text-align: center; box-sizing: border-box;&#34;&gt;
     &lt;a 
@@ -244,19 +222,6 @@
     &lt;/a&gt;
   &lt;/div&gt;
 &lt;/div&gt;
-&lt;!-- 强制覆盖浏览器给object标签的默认样式 --&gt;
-&lt;style&gt;
-  #pdf-container object {
-    border: none !important;
-    box-shadow: none !important;
-    outline: none !important;
-    background: transparent !important;
-  }
-  /* 针对部分浏览器的内嵌PDF viewer样式重置 */
-  #pdf-container object::-webkit-scrollbar {
-    display: none;
-  }
-&lt;/style&gt;
 </description>
         </item>
         <item>
@@ -270,16 +235,22 @@
   &lt;p style=&#34;font-weight: 600; margin-bottom: 10px; margin-top: 0;&#34;&gt;PDF预览：&lt;/p&gt;
   &lt;!-- 外层容器：彻底清除所有可能产生边框/阴影的样式 --&gt;
   &lt;div id=&#34;pdf-container&#34; style=&#34;width: 100%; margin: 0 auto; overflow: hidden; box-sizing: border-box; border: none; box-shadow: none; background: transparent;&#34;&gt;
-    &lt;object
-      data=&#34;/pdfs/概和统.pdf#view=FitH&amp;zoom=100&#34;
-      type=&#34;application/pdf&#34;
-      style=&#34;width: 100%; height: 1000px; border: none !important; display: block; box-sizing: border-box; overflow: hidden; box-shadow: none !important; outline: none !important;&#34;
-      scrolling=&#34;no&#34;
-    &gt;
-      &lt;div style=&#34;width: 100%; height: 1000px; display: flex; align-items: center; justify-content: center; border: none; box-sizing: border-box; box-shadow: none; outline: none;&#34;&gt;
-        无法预览，请&lt;a href=&#34;https://hanbing116.github.io/pdfs/概和统.pdf&#34; target=&#34;_blank&#34; style=&#34;color: #0078d4; text-decoration: underline;&#34;&gt;点击查看/下载&lt;/a&gt;
-      &lt;/div&gt;
-    &lt;/object&gt;
+    &lt;div class=&#34;pdf-embed&#34; style=&#34;--pdf-embed-height: 1000px;&#34;&gt;
+      &lt;iframe
+        class=&#34;pdf-embed__frame&#34;
+        src=&#34;https://hanbing116.github.io/pdfjs/web/viewer.html?file=%2Fpdfs%2F%E6%A6%82%E5%92%8C%E7%BB%9F.pdf&#34;
+        title=&#34;PDF 预览&#34;
+        loading=&#34;lazy&#34;
+        allowfullscreen&gt;
+      &lt;/iframe&gt;
+      &lt;noscript&gt;
+        &lt;p class=&#34;pdf-embed__fallback&#34;&gt;这个 PDF 需要浏览器启用 JavaScript 才能显示。&lt;/p&gt;
+      &lt;/noscript&gt;
+      &lt;p class=&#34;pdf-embed__fallback&#34;&gt;
+        如果上方空白（手机上较常见），&lt;a href=&#34;https://hanbing116.github.io/pdfs/%e6%a6%82%e5%92%8c%e7%bb%9f.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;点此在新标签页打开 / 下载 PDF&lt;/a&gt;。
+      &lt;/p&gt;
+    &lt;/div&gt;
+
   &lt;/div&gt;
   &lt;div style=&#34;margin-top: 15px; text-align: center; box-sizing: border-box;&#34;&gt;
     &lt;a 
@@ -292,19 +263,6 @@
     &lt;/a&gt;
   &lt;/div&gt;
 &lt;/div&gt;
-&lt;!-- 强制覆盖浏览器给object标签的默认样式 --&gt;
-&lt;style&gt;
-  #pdf-container object {
-    border: none !important;
-    box-shadow: none !important;
-    outline: none !important;
-    background: transparent !important;
-  }
-  /* 针对部分浏览器的内嵌PDF viewer样式重置 */
-  #pdf-container object::-webkit-scrollbar {
-    display: none;
-  }
-&lt;/style&gt;
 </description>
         </item>
         <item>
@@ -875,16 +833,22 @@
   &lt;p style=&#34;font-weight: 600; margin-bottom: 10px; margin-top: 0;&#34;&gt;PDF预览：&lt;/p&gt;
   &lt;!-- 外层容器：彻底清除所有可能产生边框/阴影的样式 --&gt;
   &lt;div id=&#34;pdf-container&#34; style=&#34;width: 100%; margin: 0 auto; overflow: hidden; box-sizing: border-box; border: none; box-shadow: none; background: transparent;&#34;&gt;
-    &lt;object
-      data=&#34;/pdfs/植物分类.pdf#view=FitH&amp;zoom=100&#34;
-      type=&#34;application/pdf&#34;
-      style=&#34;width: 100%; height: 1000px; border: none !important; display: block; box-sizing: border-box; overflow: hidden; box-shadow: none !important; outline: none !important;&#34;
-      scrolling=&#34;no&#34;
-    &gt;
-      &lt;div style=&#34;width: 100%; height: 1000px; display: flex; align-items: center; justify-content: center; border: none; box-sizing: border-box; box-shadow: none; outline: none;&#34;&gt;
-        无法预览，请&lt;a href=&#34;https://hanbing116.github.io/pdfs/植物分类.pdf&#34; target=&#34;_blank&#34; style=&#34;color: #0078d4; text-decoration: underline;&#34;&gt;点击查看/下载&lt;/a&gt;
-      &lt;/div&gt;
-    &lt;/object&gt;
+    &lt;div class=&#34;pdf-embed&#34; style=&#34;--pdf-embed-height: 1000px;&#34;&gt;
+      &lt;iframe
+        class=&#34;pdf-embed__frame&#34;
+        src=&#34;https://hanbing116.github.io/pdfjs/web/viewer.html?file=%2Fpdfs%2F%E6%A4%8D%E7%89%A9%E5%88%86%E7%B1%BB.pdf&#34;
+        title=&#34;PDF 预览&#34;
+        loading=&#34;lazy&#34;
+        allowfullscreen&gt;
+      &lt;/iframe&gt;
+      &lt;noscript&gt;
+        &lt;p class=&#34;pdf-embed__fallback&#34;&gt;这个 PDF 需要浏览器启用 JavaScript 才能显示。&lt;/p&gt;
+      &lt;/noscript&gt;
+      &lt;p class=&#34;pdf-embed__fallback&#34;&gt;
+        如果上方空白（手机上较常见），&lt;a href=&#34;https://hanbing116.github.io/pdfs/%e6%a4%8d%e7%89%a9%e5%88%86%e7%b1%bb.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;点此在新标签页打开 / 下载 PDF&lt;/a&gt;。
+      &lt;/p&gt;
+    &lt;/div&gt;
+
   &lt;/div&gt;
   &lt;div style=&#34;margin-top: 15px; text-align: center; box-sizing: border-box;&#34;&gt;
     &lt;a 
@@ -897,35 +861,28 @@
     &lt;/a&gt;
   &lt;/div&gt;
 &lt;/div&gt;
-&lt;!-- 强制覆盖浏览器给object标签的默认样式 --&gt;
-&lt;style&gt;
-  #pdf-container object {
-    border: none !important;
-    box-shadow: none !important;
-    outline: none !important;
-    background: transparent !important;
-  }
-  /* 针对部分浏览器的内嵌PDF viewer样式重置 */
-  #pdf-container object::-webkit-scrollbar {
-    display: none;
-  }
-&lt;/style&gt;
 &lt;h1 id=&#34;前半学期笔记&#34;&gt;前半学期笔记
 &lt;/h1&gt;&lt;p&gt;此部分主要是前半学期生活史、藻类、地衣、苔藓……一直到裸子植物的简单笔记&lt;/p&gt;
 &lt;div style=&#34;margin: 20px 0; padding: 10px; border: 1px solid #eee; border-radius: 8px; box-sizing: border-box;&#34;&gt;
   &lt;p style=&#34;font-weight: 600; margin-bottom: 10px; margin-top: 0;&#34;&gt;PDF预览：&lt;/p&gt;
   &lt;!-- 外层容器：彻底清除所有可能产生边框/阴影的样式 --&gt;
   &lt;div id=&#34;pdf-container&#34; style=&#34;width: 100%; margin: 0 auto; overflow: hidden; box-sizing: border-box; border: none; box-shadow: none; background: transparent;&#34;&gt;
-    &lt;object
-      data=&#34;/pdfs/前半学期笔记.pdf#view=FitH&amp;zoom=100&#34;
-      type=&#34;application/pdf&#34;
-      style=&#34;width: 100%; height: 1000px; border: none !important; display: block; box-sizing: border-box; overflow: hidden; box-shadow: none !important; outline: none !important;&#34;
-      scrolling=&#34;no&#34;
-    &gt;
-      &lt;div style=&#34;width: 100%; height: 1000px; display: flex; align-items: center; justify-content: center; border: none; box-sizing: border-box; box-shadow: none; outline: none;&#34;&gt;
-        无法预览，请&lt;a href=&#34;https://hanbing116.github.io/pdfs/前半学期笔记.pdf&#34; target=&#34;_blank&#34; style=&#34;color: #0078d4; text-decoration: underline;&#34;&gt;点击查看/下载&lt;/a&gt;
-      &lt;/div&gt;
-    &lt;/object&gt;
+    &lt;div class=&#34;pdf-embed&#34; style=&#34;--pdf-embed-height: 1000px;&#34;&gt;
+      &lt;iframe
+        class=&#34;pdf-embed__frame&#34;
+        src=&#34;https://hanbing116.github.io/pdfjs/web/viewer.html?file=%2Fpdfs%2F%E5%89%8D%E5%8D%8A%E5%AD%A6%E6%9C%9F%E7%AC%94%E8%AE%B0.pdf&#34;
+        title=&#34;PDF 预览&#34;
+        loading=&#34;lazy&#34;
+        allowfullscreen&gt;
+      &lt;/iframe&gt;
+      &lt;noscript&gt;
+        &lt;p class=&#34;pdf-embed__fallback&#34;&gt;这个 PDF 需要浏览器启用 JavaScript 才能显示。&lt;/p&gt;
+      &lt;/noscript&gt;
+      &lt;p class=&#34;pdf-embed__fallback&#34;&gt;
+        如果上方空白（手机上较常见），&lt;a href=&#34;https://hanbing116.github.io/pdfs/%e5%89%8d%e5%8d%8a%e5%ad%a6%e6%9c%9f%e7%ac%94%e8%ae%b0.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;点此在新标签页打开 / 下载 PDF&lt;/a&gt;。
+      &lt;/p&gt;
+    &lt;/div&gt;
+
   &lt;/div&gt;
   &lt;div style=&#34;margin-top: 15px; text-align: center; box-sizing: border-box;&#34;&gt;
     &lt;a 
@@ -938,34 +895,27 @@
     &lt;/a&gt;
   &lt;/div&gt;
 &lt;/div&gt;
-&lt;!-- 强制覆盖浏览器给object标签的默认样式 --&gt;
-&lt;style&gt;
-  #pdf-container object {
-    border: none !important;
-    box-shadow: none !important;
-    outline: none !important;
-    background: transparent !important;
-  }
-  /* 针对部分浏览器的内嵌PDF viewer样式重置 */
-  #pdf-container object::-webkit-scrollbar {
-    display: none;
-  }
-&lt;/style&gt;
 &lt;h1 id=&#34;期中复习范围&#34;&gt;期中复习范围
 &lt;/h1&gt;&lt;div style=&#34;margin: 20px 0; padding: 10px; border: 1px solid #eee; border-radius: 8px; box-sizing: border-box;&#34;&gt;
   &lt;p style=&#34;font-weight: 600; margin-bottom: 10px; margin-top: 0;&#34;&gt;PDF预览：&lt;/p&gt;
   &lt;!-- 外层容器：彻底清除所有可能产生边框/阴影的样式 --&gt;
   &lt;div id=&#34;pdf-container&#34; style=&#34;width: 100%; margin: 0 auto; overflow: hidden; box-sizing: border-box; border: none; box-shadow: none; background: transparent;&#34;&gt;
-    &lt;object
-      data=&#34;/pdfs/植物学期中复习.pdf#view=FitH&amp;zoom=100&#34;
-      type=&#34;application/pdf&#34;
-      style=&#34;width: 100%; height: 1000px; border: none !important; display: block; box-sizing: border-box; overflow: hidden; box-shadow: none !important; outline: none !important;&#34;
-      scrolling=&#34;no&#34;
-    &gt;
-      &lt;div style=&#34;width: 100%; height: 1000px; display: flex; align-items: center; justify-content: center; border: none; box-sizing: border-box; box-shadow: none; outline: none;&#34;&gt;
-        无法预览，请&lt;a href=&#34;https://hanbing116.github.io/pdfs/植物学期中复习.pdf&#34; target=&#34;_blank&#34; style=&#34;color: #0078d4; text-decoration: underline;&#34;&gt;点击查看/下载&lt;/a&gt;
-      &lt;/div&gt;
-    &lt;/object&gt;
+    &lt;div class=&#34;pdf-embed&#34; style=&#34;--pdf-embed-height: 1000px;&#34;&gt;
+      &lt;iframe
+        class=&#34;pdf-embed__frame&#34;
+        src=&#34;https://hanbing116.github.io/pdfjs/web/viewer.html?file=%2Fpdfs%2F%E6%A4%8D%E7%89%A9%E5%AD%A6%E6%9C%9F%E4%B8%AD%E5%A4%8D%E4%B9%A0.pdf&#34;
+        title=&#34;PDF 预览&#34;
+        loading=&#34;lazy&#34;
+        allowfullscreen&gt;
+      &lt;/iframe&gt;
+      &lt;noscript&gt;
+        &lt;p class=&#34;pdf-embed__fallback&#34;&gt;这个 PDF 需要浏览器启用 JavaScript 才能显示。&lt;/p&gt;
+      &lt;/noscript&gt;
+      &lt;p class=&#34;pdf-embed__fallback&#34;&gt;
+        如果上方空白（手机上较常见），&lt;a href=&#34;https://hanbing116.github.io/pdfs/%e6%a4%8d%e7%89%a9%e5%ad%a6%e6%9c%9f%e4%b8%ad%e5%a4%8d%e4%b9%a0.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;点此在新标签页打开 / 下载 PDF&lt;/a&gt;。
+      &lt;/p&gt;
+    &lt;/div&gt;
+
   &lt;/div&gt;
   &lt;div style=&#34;margin-top: 15px; text-align: center; box-sizing: border-box;&#34;&gt;
     &lt;a 
@@ -978,19 +928,6 @@
     &lt;/a&gt;
   &lt;/div&gt;
 &lt;/div&gt;
-&lt;!-- 强制覆盖浏览器给object标签的默认样式 --&gt;
-&lt;style&gt;
-  #pdf-container object {
-    border: none !important;
-    box-shadow: none !important;
-    outline: none !important;
-    background: transparent !important;
-  }
-  /* 针对部分浏览器的内嵌PDF viewer样式重置 */
-  #pdf-container object::-webkit-scrollbar {
-    display: none;
-  }
-&lt;/style&gt;
 &lt;h1 id=&#34;期末复习范围&#34;&gt;期末复习范围
 &lt;/h1&gt;&lt;h2 id=&#34;名词解释&#34;&gt;名词解释
 &lt;/h2&gt;&lt;ul&gt;
@@ -1049,16 +986,22 @@
   &lt;p style=&#34;font-weight: 600; margin-bottom: 10px; margin-top: 0;&#34;&gt;PDF预览：&lt;/p&gt;
   &lt;!-- 外层容器：彻底清除所有可能产生边框/阴影的样式 --&gt;
   &lt;div id=&#34;pdf-container&#34; style=&#34;width: 100%; margin: 0 auto; overflow: hidden; box-sizing: border-box; border: none; box-shadow: none; background: transparent;&#34;&gt;
-    &lt;object
-      data=&#34;/pdfs/生化.pdf#view=FitH&amp;zoom=100&#34;
-      type=&#34;application/pdf&#34;
-      style=&#34;width: 100%; height: 1000px; border: none !important; display: block; box-sizing: border-box; overflow: hidden; box-shadow: none !important; outline: none !important;&#34;
-      scrolling=&#34;no&#34;
-    &gt;
-      &lt;div style=&#34;width: 100%; height: 1000px; display: flex; align-items: center; justify-content: center; border: none; box-sizing: border-box; box-shadow: none; outline: none;&#34;&gt;
-        无法预览，请&lt;a href=&#34;https://hanbing116.github.io/pdfs/生化.pdf&#34; target=&#34;_blank&#34; style=&#34;color: #0078d4; text-decoration: underline;&#34;&gt;点击查看/下载&lt;/a&gt;
-      &lt;/div&gt;
-    &lt;/object&gt;
+    &lt;div class=&#34;pdf-embed&#34; style=&#34;--pdf-embed-height: 1000px;&#34;&gt;
+      &lt;iframe
+        class=&#34;pdf-embed__frame&#34;
+        src=&#34;https://hanbing116.github.io/pdfjs/web/viewer.html?file=%2Fpdfs%2F%E7%94%9F%E5%8C%96.pdf&#34;
+        title=&#34;PDF 预览&#34;
+        loading=&#34;lazy&#34;
+        allowfullscreen&gt;
+      &lt;/iframe&gt;
+      &lt;noscript&gt;
+        &lt;p class=&#34;pdf-embed__fallback&#34;&gt;这个 PDF 需要浏览器启用 JavaScript 才能显示。&lt;/p&gt;
+      &lt;/noscript&gt;
+      &lt;p class=&#34;pdf-embed__fallback&#34;&gt;
+        如果上方空白（手机上较常见），&lt;a href=&#34;https://hanbing116.github.io/pdfs/%e7%94%9f%e5%8c%96.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;点此在新标签页打开 / 下载 PDF&lt;/a&gt;。
+      &lt;/p&gt;
+    &lt;/div&gt;
+
   &lt;/div&gt;
   &lt;div style=&#34;margin-top: 15px; text-align: center; box-sizing: border-box;&#34;&gt;
     &lt;a 
@@ -1071,23 +1014,10 @@
     &lt;/a&gt;
   &lt;/div&gt;
 &lt;/div&gt;
-&lt;!-- 强制覆盖浏览器给object标签的默认样式 --&gt;
-&lt;style&gt;
-  #pdf-container object {
-    border: none !important;
-    box-shadow: none !important;
-    outline: none !important;
-    background: transparent !important;
-  }
-  /* 针对部分浏览器的内嵌PDF viewer样式重置 */
-  #pdf-container object::-webkit-scrollbar {
-    display: none;
-  }
-&lt;/style&gt;
 &lt;style&gt;
   @media (max-width: 768px) {
-    #pdf-container object,
-    #pdf-container iframe {
+    /* 手机端固定适配高度（原为 #pdf-container object，现改为新的 .pdf-embed 结构） */
+    #pdf-container .pdf-embed__frame {
       height: 600px !important; /* 手机端固定适配高度 */
     }
   }
@@ -1105,16 +1035,22 @@
   &lt;p style=&#34;font-weight: 600; margin-bottom: 10px; margin-top: 0;&#34;&gt;PDF预览：&lt;/p&gt;
   &lt;!-- 外层容器：彻底清除所有可能产生边框/阴影的样式 --&gt;
   &lt;div id=&#34;pdf-container&#34; style=&#34;width: 100%; margin: 0 auto; overflow: hidden; box-sizing: border-box; border: none; box-shadow: none; background: transparent;&#34;&gt;
-    &lt;object
-      data=&#34;/pdfs/有机笔记.pdf#view=FitH&amp;zoom=100&#34;
-      type=&#34;application/pdf&#34;
-      style=&#34;width: 100%; height: 1000px; border: none !important; display: block; box-sizing: border-box; overflow: hidden; box-shadow: none !important; outline: none !important;&#34;
-      scrolling=&#34;no&#34;
-    &gt;
-      &lt;div style=&#34;width: 100%; height: 1000px; display: flex; align-items: center; justify-content: center; border: none; box-sizing: border-box; box-shadow: none; outline: none;&#34;&gt;
-        无法预览，请&lt;a href=&#34;https://hanbing116.github.io/pdfs/有机笔记.pdf&#34; target=&#34;_blank&#34; style=&#34;color: #0078d4; text-decoration: underline;&#34;&gt;点击查看/下载&lt;/a&gt;
-      &lt;/div&gt;
-    &lt;/object&gt;
+    &lt;div class=&#34;pdf-embed&#34; style=&#34;--pdf-embed-height: 1000px;&#34;&gt;
+      &lt;iframe
+        class=&#34;pdf-embed__frame&#34;
+        src=&#34;https://hanbing116.github.io/pdfjs/web/viewer.html?file=%2Fpdfs%2F%E6%9C%89%E6%9C%BA%E7%AC%94%E8%AE%B0.pdf&#34;
+        title=&#34;PDF 预览&#34;
+        loading=&#34;lazy&#34;
+        allowfullscreen&gt;
+      &lt;/iframe&gt;
+      &lt;noscript&gt;
+        &lt;p class=&#34;pdf-embed__fallback&#34;&gt;这个 PDF 需要浏览器启用 JavaScript 才能显示。&lt;/p&gt;
+      &lt;/noscript&gt;
+      &lt;p class=&#34;pdf-embed__fallback&#34;&gt;
+        如果上方空白（手机上较常见），&lt;a href=&#34;https://hanbing116.github.io/pdfs/%e6%9c%89%e6%9c%ba%e7%ac%94%e8%ae%b0.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;点此在新标签页打开 / 下载 PDF&lt;/a&gt;。
+      &lt;/p&gt;
+    &lt;/div&gt;
+
   &lt;/div&gt;
   &lt;div style=&#34;margin-top: 15px; text-align: center; box-sizing: border-box;&#34;&gt;
     &lt;a 
@@ -1127,19 +1063,6 @@
     &lt;/a&gt;
   &lt;/div&gt;
 &lt;/div&gt;
-&lt;!-- 强制覆盖浏览器给object标签的默认样式 --&gt;
-&lt;style&gt;
-  #pdf-container object {
-    border: none !important;
-    box-shadow: none !important;
-    outline: none !important;
-    background: transparent !important;
-  }
-  /* 针对部分浏览器的内嵌PDF viewer样式重置 */
-  #pdf-container object::-webkit-scrollbar {
-    display: none;
-  }
-&lt;/style&gt;
 </description>
         </item>
         
